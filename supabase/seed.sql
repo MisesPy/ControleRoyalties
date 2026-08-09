@@ -1,0 +1,2 @@
+-- O projeto não possui dados iniciais. Este arquivo mantém o seed configurado
+-- explicitamente e permite executar `supabase db reset` em um clone novo.
